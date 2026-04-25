@@ -37,3 +37,7 @@ This folder contains a set of Jupyter notebooks demonstrating the implementation
 ## Notes
 
 - This repository is intended for learning and experimentation with fundamental machine learning methods.
+
+## Author
+
+- by Parth Jiman
